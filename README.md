@@ -19,8 +19,8 @@ Check if Ansible can connect to the server:
 ansible -i inventory.ini ec2 -m ping
 ```
 If the connection is successful, you’ll see a pong response.
-⚡ Step 2: Create Playbooks and Project Structure
 
+⚡ Step 2: Create Playbooks and Project Structure
 Organize your files in the following structure:
 ```
 .
