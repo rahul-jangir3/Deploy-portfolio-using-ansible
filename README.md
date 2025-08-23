@@ -11,7 +11,7 @@ Create a file named **`inventory.ini`** and add your EC2 server details:
 
 ```ini
 [ec2]
-13.201.28.226 ansible_user=ubuntu ansible_ssh_private_key_file=/home/ubuntu/abc.pem
+<YOUR_SERVER_IP> ansible_user=ubuntu ansible_ssh_private_key_file=./<your-key>.pem
 ```
 
 Check if Ansible can connect to the server:
